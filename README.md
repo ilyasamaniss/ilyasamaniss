@@ -7,7 +7,7 @@ AI/ML engineer and technical product manager in Montreal. I build LLM products, 
 Technical PM (AI & Data) at a fintech platform with 1M+ users (70K daily active), building a trading journal and analytics platform for traders.
 
 - **Multimodal LLM copilot:** Led the end-to-end build of a multimodal LLM copilot (retrieval-augmented, text and images) serving 70K daily users and deflecting ~30% of support tickets. It routes each request across GPT, Claude and Gemini and retrieves answers from a vector database of knowledge-base content.
-- **AI agents and agentic workflows:** Built internal AI agents (Claude skills) that connect through MCP to BigQuery, Datadog and other tools. One agent guides product managers to define success metrics and builds their KPI monitoring dashboard. Scheduled agent routines refresh every team's dashboards daily. Trained teams to adopt the agents.
+- **AI agents and agentic workflows:** Built internal AI agents (Claude skills, connected through MCP to company data and tools) that automate metrics tracking and dashboard reporting across teams. Trained teams to adopt them.
 - **LLM evaluation (evals):** Built automated and human-in-the-loop evals, guardrails and production monitoring. They score model and prompt changes on quality, latency and cost.
 - **Product and data:** Owned company-wide KPIs and the north-star dashboards that leadership uses. Ran A/B tests to decide which features to build, scale or cut.
 
